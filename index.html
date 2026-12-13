@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050b1b">
+<meta name="description" content="System in Real Life — turn your everyday goals into quests and level up yourself.">
+<title>System in Real Life | Level Up Yourself</title>
+<style>
+:root{--bg:#040916;--panel:#081a35;--blue:#31baff;--cyan:#8be8ff;--muted:#a8bfdc;--line:rgba(73,177,255,.32)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#eef8ff;font-family:Inter,Segoe UI,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 0%,rgba(16,103,190,.26),transparent 55%),linear-gradient(135deg,#030713,#07152c 55%,#030815)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;background-image:linear-gradient(rgba(87,177,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(87,177,255,.12) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(95,181,255,.15)}
+.brand{font-weight:900;letter-spacing:2px;font-size:14px;display:flex;align-items:center;gap:10px}.brand-mark{width:32px;height:32px;border:1px solid var(--blue);display:grid;place-items:center;color:var(--cyan);box-shadow:0 0 18px #168fff66;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}
+.navtag{font-size:11px;letter-spacing:2px;color:#8ccfff;border:1px solid var(--line);padding:9px 13px}
+.hero{min-height:690px;display:grid;place-items:center;text-align:center;padding:90px 0 65px;position:relative}
+.kicker{color:var(--cyan);font-size:11px;letter-spacing:4px;text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(42px,8vw,88px);line-height:.98;letter-spacing:-3px;margin:0 auto 24px;max-width:900px;text-shadow:0 0 28px #168fff66}
+h1 span{display:block;color:#57caff}
+.intro{max-width:650px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.8}
+.system-card{margin:48px auto 0;max-width:680px;text-align:left;padding:22px 25px;background:linear-gradient(115deg,rgba(8,36,72,.9),rgba(4,15,33,.85));border:1px solid var(--line);box-shadow:0 0 40px rgba(0,125,255,.12),inset 0 0 28px rgba(29,136,255,.07);position:relative}
+.system-card:before,.system-card:after{content:"";position:absolute;width:35px;height:2px;background:var(--blue);box-shadow:0 0 12px var(--blue)}.system-card:before{top:-1px;left:18px}.system-card:after{bottom:-1px;right:18px}
+.card-top{display:flex;justify-content:space-between;color:#7bcfff;font-size:10px;letter-spacing:2px}.system-message{font-size:clamp(17px,3vw,22px);font-weight:700;margin:20px 0 8px}.system-sub{font-size:13px;color:#9bb8d8;line-height:1.7}
+.scroll-cue{margin-top:55px;color:#76bde9;font-size:10px;letter-spacing:3px}.arrow{display:block;font-size:22px;margin-top:9px;animation:bob 1.5s infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+section{padding:90px 0;scroll-margin-top:20px}.section-label{font-size:10px;color:var(--cyan);letter-spacing:4px;text-align:center}.section-title{text-align:center;font-size:clamp(29px,5vw,48px);margin:13px 0 15px}.section-desc{text-align:center;color:var(--muted);max-width:650px;line-height:1.75;margin:0 auto 42px}
+.download-section{padding-top:65px}.download-panel{max-width:820px;margin:auto;padding:clamp(26px,6vw,58px);text-align:center;background:linear-gradient(145deg,rgba(8,36,73,.96),rgba(4,13,30,.98));border:1px solid rgba(70,181,255,.55);box-shadow:0 0 65px rgba(0,135,255,.18),inset 0 0 45px rgba(29,136,255,.08);position:relative;overflow:hidden}
+.download-panel:before{content:"";position:absolute;inset:-60% -20%;background:linear-gradient(110deg,transparent 40%,rgba(85,194,255,.08) 50%,transparent 60%);transform:translateX(-70%);animation:scan 5s infinite}
+@keyframes scan{to{transform:translateX(70%)}}
+.download-icon{font-size:45px;color:var(--cyan);filter:drop-shadow(0 0 15px #1ba9ff);margin-bottom:15px}.download-panel h2{font-size:clamp(30px,6vw,55px);margin:0 0 12px;letter-spacing:1px}.download-panel p{color:#a9c5e4;line-height:1.7;margin:0 auto 30px;max-width:520px}
+.download-btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-width:min(100%,340px);padding:21px 28px;background:linear-gradient(100deg,#0879d5,#19baff);border:1px solid #a4e8ff;color:white;font-weight:900;letter-spacing:2px;font-size:17px;box-shadow:0 0 18px #159dff99,0 0 45px #087bdb55;transition:.25s;position:relative;z-index:1}
+.download-btn:hover{transform:translateY(-4px);box-shadow:0 0 28px #159dff,0 0 65px #087bdb88}.download-note{font-size:11px!important;color:#7899bd!important;margin:18px 0 0!important}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{padding:25px;background:linear-gradient(145deg,rgba(10,34,66,.8),rgba(5,14,31,.9));border:1px solid rgba(75,158,224,.23);min-height:170px}.feature .ico{font-size:25px;color:var(--cyan);text-shadow:0 0 14px #168fff}.feature h3{font-size:16px;margin:17px 0 9px}.feature p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.about-box{max-width:850px;margin:auto;padding:30px;border-left:2px solid var(--blue);background:rgba(8,28,55,.65);color:var(--muted);line-height:1.9}.about-box strong{color:#eaf8ff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.step{text-align:center;padding:20px 12px;border:1px solid rgba(75,158,224,.2);background:rgba(6,22,45,.65)}.step b{display:block;color:var(--cyan);font-size:12px;letter-spacing:2px;margin-bottom:10px}.step span{font-size:13px;color:#bdd1e8}
+footer{border-top:1px solid rgba(95,181,255,.16);padding:30px 0;text-align:center;color:#7895b7;font-size:11px;letter-spacing:1px}
+@media(max-width:700px){.hero{min-height:650px;padding-top:75px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.intro{font-size:15px}.system-card{padding:19px}.section-title{letter-spacing:-1px}section{padding:70px 0}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="brand" href="#home"><span class="brand-mark"><span>✦</span></span> SYSTEM IN REAL LIFE</a>
+    <a class="navtag" href="#download">GET THE APP ↓</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap" id="home">
+    <div>
+      <div class="kicker">◈ REAL LIFE SYSTEM INTERFACE ◈</div>
+      <h1>YOUR LIFE.<span>YOUR SYSTEM.</span></h1>
+      <p class="intro">What if your everyday life felt like a game? <strong>System in Real Life</strong> is designed to turn personal growth into a journey of goals, challenges and progress. Start your next level in the real world.</p>
+      <div class="system-card">
+        <div class="card-top"><span>SYSTEM NOTIFICATION</span><span>● ONLINE</span></div>
+        <div class="system-message">A new journey is waiting for you.</div>
+        <div class="system-sub">Set your goals. Take on challenges. Track your progress. Build better habits — one step at a time.</div>
+      </div>
+      <div class="scroll-cue">SCROLL DOWN TO ACCESS DOWNLOAD<span class="arrow">⌄</span></div>
+    </div>
+  </section>
+
+  <section class="download-section wrap" id="download">
+    <div class="section-label">◈ SYSTEM ACCESS ◈</div>
+    <h2 class="section-title">DOWNLOAD THE SYSTEM</h2>
+    <p class="section-desc">Your real-life progression starts with one step. Get the app and begin your journey.</p>
+    <div class="download-panel">
+      <div class="download-icon">⇩</div>
+      <h2>READY TO LEVEL UP?</h2>
+      <p>Install System in Real Life and turn your goals into action. Your next chapter starts now.</p>
+      <!-- Replace the URL below with your destination website URL.
+           Example: https://example.com -->
+      <a class="download-btn" id="downloadButton" href="https://gofile.io/d/5WQUBC0G">
+        <span>↗</span> DOWNLOAD
+      </a>
+      <p class="download-note">ANDROID APK • Direct download</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="features">
+    <div class="section-label">◈ SYSTEM DATABASE ◈</div>
+    <h2 class="section-title">ABOUT THIS APP</h2>
+    <p class="section-desc">A real-world self-improvement experience inspired by game-like progression systems.</p>
+    <div class="grid">
+      <article class="feature"><div class="ico">⌖</div><h3>Personal Progress</h3><p>Keep your goals and daily progress in one place and stay focused on moving forward.</p></article>
+      <article class="feature"><div class="ico">⚡</div><h3>Daily Challenges</h3><p>Turn useful everyday actions into achievable challenges and build consistency.</p></article>
+      <article class="feature"><div class="ico">◇</div><h3>Level-Up Mindset</h3><p>Make small improvements, track milestones and celebrate the progress you earn.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="about">
+    <div class="section-label">◈ ABOUT THE PROJECT ◈</div>
+    <h2 class="section-title">BUILT FOR YOUR REAL LIFE</h2>
+    <div class="about-box"><strong>System in Real Life</strong> brings a game-inspired interface to personal development. The idea is simple: make your everyday goals feel more structured, motivating and rewarding. Whether you're learning something new, building a routine or working toward a personal target, every small step counts. <br><br><strong>Note:</strong> Features shown on this website are introductory descriptions. The actual features available depend on the version of the app you install.</div>
+    <div class="steps">
+      <div class="step"><b>01 / START</b><span>Download and install the app.</span></div>
+      <div class="step"><b>02 / SET GOALS</b><span>Choose what you want to improve.</span></div>
+      <div class="step"><b>03 / PROGRESS</b><span>Keep taking steps toward your goals.</span></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">SYSTEM IN REAL LIFE <span style="color:#39baff">•</span> LEVEL UP YOURSELF<br><br>© <span id="year"></span> System in Real Life. All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
